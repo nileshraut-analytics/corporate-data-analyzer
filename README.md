@@ -1,5 +1,7 @@
 # Corporate Data Analyzer
 
+![Application UI](app_interface.png)
+
 A Python-based desktop application for analyzing business datasets using a simple graphical interface.
 
 ## Features
